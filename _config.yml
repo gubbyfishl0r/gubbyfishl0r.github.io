@@ -1,0 +1,5 @@
+title: Local LLM notes
+description: Benchmarks and settings from running LLMs at home on consumer hardware
+theme: minima
+plugins:
+  - jekyll-feed
